@@ -1,7 +1,7 @@
 {
   "Funda|Beverwijk|https://www.funda.nl/zoeken/huur?selected_area=%5B%22beverwijk%22%5D&price=%22-1600%22&rooms=%222-%22": {
     "digest": "0f874a3e171b2e7f35f8717a9a4c91324b594fe1bbf6c45135111cc16f236d52",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "200",
     "title": "Je bent bijna op de pagina die je zoekt [funda]",
     "bron": "Funda",
@@ -24,7 +24,7 @@
   },
   "Pararius|Beverwijk|https://www.pararius.nl/huurwoningen/beverwijk/0-1600/2-slaapkamers": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Pararius",
@@ -47,7 +47,7 @@
   },
   "Jaap|Beverwijk|https://www.jaap.nl/huurhuizen/beverwijk?prijsvan=0&prijstot=1600": {
     "digest": "0f2fc501b1b40f22bdeacc1dd2b738d77293c2893d5f611fe788b2ddedd218a1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "401",
     "title": "",
     "bron": "Jaap",
@@ -70,7 +70,7 @@
   },
   "Huislijn|Beverwijk|https://www.huislijn.nl/huurwoning/beverwijk": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Huislijn",
@@ -93,7 +93,7 @@
   },
   "Huurwoningen.nl|Beverwijk|https://www.huurwoningen.nl/in/beverwijk/": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Huurwoningen.nl",
@@ -115,8 +115,8 @@
     }
   },
   "Kamernet|Beverwijk|https://www.kamernet.nl/huren/appartement-beverwijk?maxRent=1600": {
-    "digest": "9e79e28c40c99ac6227644315c04613e7d134e609d686418dc28b15571926e14",
-    "checked_at": "2026-12-17 13:05",
+    "digest": "d275fb0762e843e7dcbc0b8a34cc12817d3ce05996ece0377858006a5c5f5fd8",
+    "checked_at": "2026-12-18 12:45",
     "status": "200",
     "title": "",
     "bron": "Kamernet",
@@ -125,8 +125,8 @@
     "prioriteit": 2,
     "focus": "huurwoningen",
     "ai": {
-      "score": 58,
-      "label": "Mogelijk nieuw aanbod",
+      "score": 76,
+      "label": "Waarschijnlijk nieuwe woning",
       "reasons": [
         "prioriteit 2",
         "directe bron",
@@ -138,14 +138,14 @@
         "€ 759",
         "€1650"
       ],
-      "snippet": "Appartementen Beverwijk, Huur appartement in Beverwijk | Kamernet Woningaanbod Gratis woning verhuren Inloggen Account maken Plaats of postcode Plaats of postcode +10 km ​ Appartement max Huurprijs (€) min Grootte (m²) Zo",
-      "noise_count": 2,
+      "snippet": "Appartementen Beverwijk, Huur appartement in Beverwijk | Kamernet Woningaanbod Account maken Inloggen Gratis woning verhuren Plaats of postcode Plaats of postcode +10 km ​ Appartement max Huurprijs (€) min Grootte (m²) Zo",
+      "noise_count": 1,
       "google_noise": false
     }
   },
   "Vesteda|Beverwijk|https://www.vesteda.com/nl/woningaanbod/zoeken/?location=beverwijk&huurprijsmax=1600&kamers=2": {
     "digest": "6195da6e05d0a433e105c37585a342f360a00720064e8c14e315f917f455a129",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "200",
     "title": "Huurwoning zoeken in heel Nederland | Vesteda | Vesteda",
     "bron": "Vesteda",
@@ -170,7 +170,7 @@
   },
   "Woonopmaat|Beverwijk|https://www.woonopmaat.nl/woningaanbod/": {
     "digest": "f79acae87b6ef957828daaa5730fffe86dfc11d1376bf2138a19ad720bf0e8d1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "200",
     "title": "Huurwoning | Woonopmaat",
     "bron": "Woonopmaat",
@@ -195,7 +195,7 @@
   },
   "Kennemer Wonen|Beverwijk|https://www.kennemerwonen.nl/aanbod/": {
     "digest": "c2719aef17d73f14a2239ea2400133a05b87438d1c5f8a8e14dc588e1ee920a1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "404",
     "title": "Pagina niet gevonden - Kennemer Wonen",
     "bron": "Kennemer Wonen",
@@ -220,7 +220,7 @@
   },
   "Pre Wonen|Beverwijk|https://www.prewonen.nl/woningaanbod/": {
     "digest": "fa780f036b4ecd162692744ea4b2f0c2d08350d78b58fca8c1b375e4bec39452",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "404",
     "title": "Oeps, deze pagina bestaat niet (meer)... - Pré Wonen",
     "bron": "Pre Wonen",
@@ -244,8 +244,8 @@
     }
   },
   "WoningNet|Beverwijk|https://www.woningnet.nl/": {
-    "digest": "0ad16a7909b58b3653d2c3854d6c669633425df822b885818267d5e2614cf63a",
-    "checked_at": "2026-12-17 13:05",
+    "digest": "10a1eba75b6d7e14651c1daf8d8d0ad9c6fddea573f3c675e151d6a163b4b295",
+    "checked_at": "2026-12-18 12:45",
     "status": "200",
     "title": "Homepage - WoningNet",
     "bron": "WoningNet",
@@ -263,14 +263,14 @@
         "listing-snippet"
       ],
       "signals": [],
-      "snippet": "n Ik zoek een woning Met DĀK op zoek naar je nieuwe (t)huis. Zoek en reageer op huurwoningen in al onze regio's. Altijd op de hoogte van het nieuwste woningaanbod. <i aria-hi",
+      "snippet": "n Ik zoek een woning Met DĀK op zoek naar je nieuwe (t)huis. Zoek en reageer op huurwoningen in al onze regio's. Altijd op de hoogte van het nieuwste woningaanbod. <i aria-hidden=\"true\"",
       "noise_count": 0,
       "google_noise": false
     }
   },
   "ZVH|Beverwijk|https://www.zvh.nl/aanbod/": {
     "digest": "1601651306b2f7cd5e217d6aa5c4c9219b2fb84ba8068de2820b8846ab524e17",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "404",
     "title": "",
     "bron": "ZVH",
@@ -295,7 +295,7 @@
   },
   "Funda|Heemskerk|https://www.funda.nl/zoeken/huur?selected_area=%5B%22heemskerk%22%5D&price=%22-1600%22&rooms=%222-%22": {
     "digest": "0f874a3e171b2e7f35f8717a9a4c91324b594fe1bbf6c45135111cc16f236d52",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "200",
     "title": "Je bent bijna op de pagina die je zoekt [funda]",
     "bron": "Funda",
@@ -318,7 +318,7 @@
   },
   "Pararius|Heemskerk|https://www.pararius.nl/huurwoningen/heemskerk/0-1600/2-slaapkamers": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Pararius",
@@ -341,7 +341,7 @@
   },
   "Jaap|Heemskerk|https://www.jaap.nl/huurhuizen/heemskerk?prijsvan=0&prijstot=1600": {
     "digest": "0f2fc501b1b40f22bdeacc1dd2b738d77293c2893d5f611fe788b2ddedd218a1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "401",
     "title": "",
     "bron": "Jaap",
@@ -364,7 +364,7 @@
   },
   "Huislijn|Heemskerk|https://www.huislijn.nl/huurwoning/heemskerk": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Huislijn",
@@ -387,7 +387,7 @@
   },
   "Huurwoningen.nl|Heemskerk|https://www.huurwoningen.nl/in/heemskerk/": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Huurwoningen.nl",
@@ -409,8 +409,8 @@
     }
   },
   "Kamernet|Heemskerk|https://www.kamernet.nl/huren/appartement-heemskerk?maxRent=1600": {
-    "digest": "5e56ddf804d7afd77c7b46223affa470ec80f2c93e21d152a41023c88a03d177",
-    "checked_at": "2026-12-17 13:05",
+    "digest": "c8e8f2e68ecf0e04039f7380699b4690bc194ccf9a25dc95cffa4aa1f7ec6c31",
+    "checked_at": "2026-12-18 12:45",
     "status": "200",
     "title": "",
     "bron": "Kamernet",
@@ -438,7 +438,7 @@
   },
   "Vesteda|Heemskerk|https://www.vesteda.com/nl/woningaanbod/zoeken/?location=heemskerk&huurprijsmax=1600&kamers=2": {
     "digest": "6195da6e05d0a433e105c37585a342f360a00720064e8c14e315f917f455a129",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "200",
     "title": "Huurwoning zoeken in heel Nederland | Vesteda | Vesteda",
     "bron": "Vesteda",
@@ -463,7 +463,7 @@
   },
   "Woonopmaat|Heemskerk|https://www.woonopmaat.nl/woningaanbod/": {
     "digest": "f79acae87b6ef957828daaa5730fffe86dfc11d1376bf2138a19ad720bf0e8d1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "200",
     "title": "Huurwoning | Woonopmaat",
     "bron": "Woonopmaat",
@@ -488,7 +488,7 @@
   },
   "Kennemer Wonen|Heemskerk|https://www.kennemerwonen.nl/aanbod/": {
     "digest": "c2719aef17d73f14a2239ea2400133a05b87438d1c5f8a8e14dc588e1ee920a1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "404",
     "title": "Pagina niet gevonden - Kennemer Wonen",
     "bron": "Kennemer Wonen",
@@ -513,7 +513,7 @@
   },
   "Pre Wonen|Heemskerk|https://www.prewonen.nl/woningaanbod/": {
     "digest": "fa780f036b4ecd162692744ea4b2f0c2d08350d78b58fca8c1b375e4bec39452",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "404",
     "title": "Oeps, deze pagina bestaat niet (meer)... - Pré Wonen",
     "bron": "Pre Wonen",
@@ -537,8 +537,8 @@
     }
   },
   "WoningNet|Heemskerk|https://www.woningnet.nl/": {
-    "digest": "0ad16a7909b58b3653d2c3854d6c669633425df822b885818267d5e2614cf63a",
-    "checked_at": "2026-12-17 13:05",
+    "digest": "10a1eba75b6d7e14651c1daf8d8d0ad9c6fddea573f3c675e151d6a163b4b295",
+    "checked_at": "2026-12-18 12:45",
     "status": "200",
     "title": "Homepage - WoningNet",
     "bron": "WoningNet",
@@ -556,14 +556,14 @@
         "listing-snippet"
       ],
       "signals": [],
-      "snippet": "n Ik zoek een woning Met DĀK op zoek naar je nieuwe (t)huis. Zoek en reageer op huurwoningen in al onze regio's. Altijd op de hoogte van het nieuwste woningaanbod. <i aria-hi",
+      "snippet": "n Ik zoek een woning Met DĀK op zoek naar je nieuwe (t)huis. Zoek en reageer op huurwoningen in al onze regio's. Altijd op de hoogte van het nieuwste woningaanbod. <i aria-hidden=\"true\"",
       "noise_count": 0,
       "google_noise": false
     }
   },
   "ZVH|Heemskerk|https://www.zvh.nl/aanbod/": {
     "digest": "1601651306b2f7cd5e217d6aa5c4c9219b2fb84ba8068de2820b8846ab524e17",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "404",
     "title": "",
     "bron": "ZVH",
@@ -588,7 +588,7 @@
   },
   "Funda|Uitgeest|https://www.funda.nl/zoeken/huur?selected_area=%5B%22uitgeest%22%5D&price=%22-1600%22&rooms=%222-%22": {
     "digest": "0f874a3e171b2e7f35f8717a9a4c91324b594fe1bbf6c45135111cc16f236d52",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "200",
     "title": "Je bent bijna op de pagina die je zoekt [funda]",
     "bron": "Funda",
@@ -611,7 +611,7 @@
   },
   "Pararius|Uitgeest|https://www.pararius.nl/huurwoningen/uitgeest/0-1600/2-slaapkamers": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:45",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Pararius",
@@ -634,7 +634,7 @@
   },
   "Jaap|Uitgeest|https://www.jaap.nl/huurhuizen/uitgeest?prijsvan=0&prijstot=1600": {
     "digest": "0f2fc501b1b40f22bdeacc1dd2b738d77293c2893d5f611fe788b2ddedd218a1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "401",
     "title": "",
     "bron": "Jaap",
@@ -657,7 +657,7 @@
   },
   "Huislijn|Uitgeest|https://www.huislijn.nl/huurwoning/uitgeest": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Huislijn",
@@ -680,7 +680,7 @@
   },
   "Huurwoningen.nl|Uitgeest|https://www.huurwoningen.nl/in/uitgeest/": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Huurwoningen.nl",
@@ -703,7 +703,7 @@
   },
   "Kamernet|Uitgeest|https://www.kamernet.nl/huren/appartement-uitgeest?maxRent=1600": {
     "digest": "9d5a082f82643a3f2c2afa36977159dc9a12b557a210a6e2f601e5e6f6064e68",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "200",
     "title": "",
     "bron": "Kamernet",
@@ -732,7 +732,7 @@
   },
   "Vesteda|Uitgeest|https://www.vesteda.com/nl/woningaanbod/zoeken/?location=uitgeest&huurprijsmax=1600&kamers=2": {
     "digest": "6195da6e05d0a433e105c37585a342f360a00720064e8c14e315f917f455a129",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "200",
     "title": "Huurwoning zoeken in heel Nederland | Vesteda | Vesteda",
     "bron": "Vesteda",
@@ -757,7 +757,7 @@
   },
   "Woonopmaat|Uitgeest|https://www.woonopmaat.nl/woningaanbod/": {
     "digest": "f79acae87b6ef957828daaa5730fffe86dfc11d1376bf2138a19ad720bf0e8d1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "200",
     "title": "Huurwoning | Woonopmaat",
     "bron": "Woonopmaat",
@@ -782,7 +782,7 @@
   },
   "Kennemer Wonen|Uitgeest|https://www.kennemerwonen.nl/aanbod/": {
     "digest": "c2719aef17d73f14a2239ea2400133a05b87438d1c5f8a8e14dc588e1ee920a1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "404",
     "title": "Pagina niet gevonden - Kennemer Wonen",
     "bron": "Kennemer Wonen",
@@ -807,7 +807,7 @@
   },
   "Pre Wonen|Uitgeest|https://www.prewonen.nl/woningaanbod/": {
     "digest": "fa780f036b4ecd162692744ea4b2f0c2d08350d78b58fca8c1b375e4bec39452",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "404",
     "title": "Oeps, deze pagina bestaat niet (meer)... - Pré Wonen",
     "bron": "Pre Wonen",
@@ -831,8 +831,8 @@
     }
   },
   "WoningNet|Uitgeest|https://www.woningnet.nl/": {
-    "digest": "0ad16a7909b58b3653d2c3854d6c669633425df822b885818267d5e2614cf63a",
-    "checked_at": "2026-12-17 13:05",
+    "digest": "10a1eba75b6d7e14651c1daf8d8d0ad9c6fddea573f3c675e151d6a163b4b295",
+    "checked_at": "2026-12-18 12:46",
     "status": "200",
     "title": "Homepage - WoningNet",
     "bron": "WoningNet",
@@ -850,14 +850,14 @@
         "listing-snippet"
       ],
       "signals": [],
-      "snippet": "n Ik zoek een woning Met DĀK op zoek naar je nieuwe (t)huis. Zoek en reageer op huurwoningen in al onze regio's. Altijd op de hoogte van het nieuwste woningaanbod. <i aria-hi",
+      "snippet": "n Ik zoek een woning Met DĀK op zoek naar je nieuwe (t)huis. Zoek en reageer op huurwoningen in al onze regio's. Altijd op de hoogte van het nieuwste woningaanbod. <i aria-hidden=\"true\"",
       "noise_count": 0,
       "google_noise": false
     }
   },
   "ZVH|Uitgeest|https://www.zvh.nl/aanbod/": {
     "digest": "1601651306b2f7cd5e217d6aa5c4c9219b2fb84ba8068de2820b8846ab524e17",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "404",
     "title": "",
     "bron": "ZVH",
@@ -882,7 +882,7 @@
   },
   "Funda|Castricum|https://www.funda.nl/zoeken/huur?selected_area=%5B%22castricum%22%5D&price=%22-1600%22&rooms=%222-%22": {
     "digest": "0f874a3e171b2e7f35f8717a9a4c91324b594fe1bbf6c45135111cc16f236d52",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "200",
     "title": "Je bent bijna op de pagina die je zoekt [funda]",
     "bron": "Funda",
@@ -905,7 +905,7 @@
   },
   "Pararius|Castricum|https://www.pararius.nl/huurwoningen/castricum/0-1600/2-slaapkamers": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Pararius",
@@ -928,7 +928,7 @@
   },
   "Jaap|Castricum|https://www.jaap.nl/huurhuizen/castricum?prijsvan=0&prijstot=1600": {
     "digest": "0f2fc501b1b40f22bdeacc1dd2b738d77293c2893d5f611fe788b2ddedd218a1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "401",
     "title": "",
     "bron": "Jaap",
@@ -951,7 +951,7 @@
   },
   "Huislijn|Castricum|https://www.huislijn.nl/huurwoning/castricum": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Huislijn",
@@ -974,7 +974,7 @@
   },
   "Huurwoningen.nl|Castricum|https://www.huurwoningen.nl/in/castricum/": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Huurwoningen.nl",
@@ -997,7 +997,7 @@
   },
   "Kamernet|Castricum|https://www.kamernet.nl/huren/appartement-castricum?maxRent=1600": {
     "digest": "ab6f5f11bdcd4a7e3cb8ea69ec9e8f5dbbaa366222e31214b89e9571c5ddf36d",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "200",
     "title": "",
     "bron": "Kamernet",
@@ -1026,7 +1026,7 @@
   },
   "Vesteda|Castricum|https://www.vesteda.com/nl/woningaanbod/zoeken/?location=castricum&huurprijsmax=1600&kamers=2": {
     "digest": "6195da6e05d0a433e105c37585a342f360a00720064e8c14e315f917f455a129",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "200",
     "title": "Huurwoning zoeken in heel Nederland | Vesteda | Vesteda",
     "bron": "Vesteda",
@@ -1051,7 +1051,7 @@
   },
   "Woonopmaat|Castricum|https://www.woonopmaat.nl/woningaanbod/": {
     "digest": "f79acae87b6ef957828daaa5730fffe86dfc11d1376bf2138a19ad720bf0e8d1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "200",
     "title": "Huurwoning | Woonopmaat",
     "bron": "Woonopmaat",
@@ -1076,7 +1076,7 @@
   },
   "Kennemer Wonen|Castricum|https://www.kennemerwonen.nl/aanbod/": {
     "digest": "c2719aef17d73f14a2239ea2400133a05b87438d1c5f8a8e14dc588e1ee920a1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "404",
     "title": "Pagina niet gevonden - Kennemer Wonen",
     "bron": "Kennemer Wonen",
@@ -1101,7 +1101,7 @@
   },
   "Pre Wonen|Castricum|https://www.prewonen.nl/woningaanbod/": {
     "digest": "fa780f036b4ecd162692744ea4b2f0c2d08350d78b58fca8c1b375e4bec39452",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "404",
     "title": "Oeps, deze pagina bestaat niet (meer)... - Pré Wonen",
     "bron": "Pre Wonen",
@@ -1125,8 +1125,8 @@
     }
   },
   "WoningNet|Castricum|https://www.woningnet.nl/": {
-    "digest": "0ad16a7909b58b3653d2c3854d6c669633425df822b885818267d5e2614cf63a",
-    "checked_at": "2026-12-17 13:05",
+    "digest": "10a1eba75b6d7e14651c1daf8d8d0ad9c6fddea573f3c675e151d6a163b4b295",
+    "checked_at": "2026-12-18 12:46",
     "status": "200",
     "title": "Homepage - WoningNet",
     "bron": "WoningNet",
@@ -1144,14 +1144,14 @@
         "listing-snippet"
       ],
       "signals": [],
-      "snippet": "n Ik zoek een woning Met DĀK op zoek naar je nieuwe (t)huis. Zoek en reageer op huurwoningen in al onze regio's. Altijd op de hoogte van het nieuwste woningaanbod. <i aria-hi",
+      "snippet": "n Ik zoek een woning Met DĀK op zoek naar je nieuwe (t)huis. Zoek en reageer op huurwoningen in al onze regio's. Altijd op de hoogte van het nieuwste woningaanbod. <i aria-hidden=\"true\"",
       "noise_count": 0,
       "google_noise": false
     }
   },
   "ZVH|Castricum|https://www.zvh.nl/aanbod/": {
     "digest": "1601651306b2f7cd5e217d6aa5c4c9219b2fb84ba8068de2820b8846ab524e17",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "404",
     "title": "",
     "bron": "ZVH",
@@ -1176,7 +1176,7 @@
   },
   "Funda|Assendelft|https://www.funda.nl/zoeken/huur?selected_area=%5B%22assendelft%22%5D&price=%22-1600%22&rooms=%222-%22": {
     "digest": "0f874a3e171b2e7f35f8717a9a4c91324b594fe1bbf6c45135111cc16f236d52",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "200",
     "title": "Je bent bijna op de pagina die je zoekt [funda]",
     "bron": "Funda",
@@ -1199,7 +1199,7 @@
   },
   "Pararius|Assendelft|https://www.pararius.nl/huurwoningen/assendelft/0-1600/2-slaapkamers": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Pararius",
@@ -1222,7 +1222,7 @@
   },
   "Jaap|Assendelft|https://www.jaap.nl/huurhuizen/assendelft?prijsvan=0&prijstot=1600": {
     "digest": "0f2fc501b1b40f22bdeacc1dd2b738d77293c2893d5f611fe788b2ddedd218a1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "401",
     "title": "",
     "bron": "Jaap",
@@ -1245,7 +1245,7 @@
   },
   "Huislijn|Assendelft|https://www.huislijn.nl/huurwoning/assendelft": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Huislijn",
@@ -1268,7 +1268,7 @@
   },
   "Huurwoningen.nl|Assendelft|https://www.huurwoningen.nl/in/assendelft/": {
     "digest": "01b805fc388d107807daa0e975d06b03fdac48460290a2fc34b5505d5b17ca09",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "403",
     "title": "Just a moment...",
     "bron": "Huurwoningen.nl",
@@ -1290,8 +1290,8 @@
     }
   },
   "Kamernet|Assendelft|https://www.kamernet.nl/huren/appartement-assendelft?maxRent=1600": {
-    "digest": "0a2d8ca9b82b9bf4c6d5cdaaab52099872d93d9f787748d99412941cae2a77d3",
-    "checked_at": "2026-12-17 13:05",
+    "digest": "32f569d5b5a3d34cae1d465df745159ebe8a93fb817d6d7bbb300bfea0ca1c67",
+    "checked_at": "2026-12-18 12:46",
     "status": "200",
     "title": "",
     "bron": "Kamernet",
@@ -1311,14 +1311,14 @@
       "signals": [
         "€ 950"
       ],
-      "snippet": "Appartementen Assendelft, Huur appartement in Assendelft | Kamernet Woningaanbod Gratis woning verhuren Inloggen Account maken Plaats of postcode Plaats of postcode +10 km ​ Appartement max Huurprijs (€) min Grootte (m²) Z",
+      "snippet": "Appartementen Assendelft, Huur appartement in Assendelft | Kamernet Woningaanbod Account maken Inloggen Gratis woning verhuren Plaats of postcode Plaats of postcode +10 km ​ Appartement max Huurprijs (€) min Grootte (m²) Z",
       "noise_count": 1,
       "google_noise": false
     }
   },
   "Vesteda|Assendelft|https://www.vesteda.com/nl/woningaanbod/zoeken/?location=assendelft&huurprijsmax=1600&kamers=2": {
     "digest": "6195da6e05d0a433e105c37585a342f360a00720064e8c14e315f917f455a129",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "200",
     "title": "Huurwoning zoeken in heel Nederland | Vesteda | Vesteda",
     "bron": "Vesteda",
@@ -1343,7 +1343,7 @@
   },
   "Woonopmaat|Assendelft|https://www.woonopmaat.nl/woningaanbod/": {
     "digest": "f79acae87b6ef957828daaa5730fffe86dfc11d1376bf2138a19ad720bf0e8d1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "200",
     "title": "Huurwoning | Woonopmaat",
     "bron": "Woonopmaat",
@@ -1368,7 +1368,7 @@
   },
   "Kennemer Wonen|Assendelft|https://www.kennemerwonen.nl/aanbod/": {
     "digest": "c2719aef17d73f14a2239ea2400133a05b87438d1c5f8a8e14dc588e1ee920a1",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "404",
     "title": "Pagina niet gevonden - Kennemer Wonen",
     "bron": "Kennemer Wonen",
@@ -1393,7 +1393,7 @@
   },
   "Pre Wonen|Assendelft|https://www.prewonen.nl/woningaanbod/": {
     "digest": "fa780f036b4ecd162692744ea4b2f0c2d08350d78b58fca8c1b375e4bec39452",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "404",
     "title": "Oeps, deze pagina bestaat niet (meer)... - Pré Wonen",
     "bron": "Pre Wonen",
@@ -1417,8 +1417,8 @@
     }
   },
   "WoningNet|Assendelft|https://www.woningnet.nl/": {
-    "digest": "0ad16a7909b58b3653d2c3854d6c669633425df822b885818267d5e2614cf63a",
-    "checked_at": "2026-12-17 13:05",
+    "digest": "10a1eba75b6d7e14651c1daf8d8d0ad9c6fddea573f3c675e151d6a163b4b295",
+    "checked_at": "2026-12-18 12:46",
     "status": "200",
     "title": "Homepage - WoningNet",
     "bron": "WoningNet",
@@ -1436,14 +1436,14 @@
         "listing-snippet"
       ],
       "signals": [],
-      "snippet": "n Ik zoek een woning Met DĀK op zoek naar je nieuwe (t)huis. Zoek en reageer op huurwoningen in al onze regio's. Altijd op de hoogte van het nieuwste woningaanbod. <i aria-hi",
+      "snippet": "n Ik zoek een woning Met DĀK op zoek naar je nieuwe (t)huis. Zoek en reageer op huurwoningen in al onze regio's. Altijd op de hoogte van het nieuwste woningaanbod. <i aria-hidden=\"true\"",
       "noise_count": 0,
       "google_noise": false
     }
   },
   "ZVH|Assendelft|https://www.zvh.nl/aanbod/": {
     "digest": "1601651306b2f7cd5e217d6aa5c4c9219b2fb84ba8068de2820b8846ab524e17",
-    "checked_at": "2026-12-17 13:05",
+    "checked_at": "2026-12-18 12:46",
     "status": "404",
     "title": "",
     "bron": "ZVH",
